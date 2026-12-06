@@ -20,7 +20,7 @@
     "@types/three": "^0.178.1",
     "prettier": "^3.6.2",
     "snyk": "^1.1298.1",
-    "terser": "^5.43.1",
+    "terser": "^5.51.3",
     "typescript": "^5.8.3"
   }
 }
